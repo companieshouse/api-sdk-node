@@ -14,8 +14,8 @@
         "coverage:report": "nyc --reporter=lcov --reporter=text npm run test",
         "lint": "eslint 'src/*.ts' 'src/**/*.ts' 'test/**/*.ts'",
         "lint:fix": "eslint 'src/*.ts' 'src/**/*.ts' 'test/**/*.ts' --fix",
-        "prepublishOnly": "[ ! -d node_modules ] && npm install; tsc",
-        "postpublish": "rm -rf dist"
+        "prepack": "[ ! -d node_modules ] && npm install; tsc",
+        "postpack": "rm -rf dist"
     },
     "dependencies": {
         "axios": "^1.8.2",
