@@ -102,21 +102,36 @@ export interface CompanyOfficersLinks {
 }
 
 export interface CompanyOfficer {
-  address: Address;
-  appointedOn: string;
-  countryOfResidence?: string;
-  dateOfBirth?: DateOfBirth;
-  formerNames?: FormerName[];
-  identification?: Identification;
-  links: CompanyOfficerLinks;
-  name: string;
-  nationality?: string;
-  occupation?: string;
-  officerRole: string;
-  principalOfficeAddress?: Address;
-  contactDetails: ContactDetails;
-  responsibilities?: string;
-  resignedOn?: string;
+    address: Address;
+    appointedOn: string;
+    countryOfResidence?: string;
+    dateOfBirth?: DateOfBirth;
+    formerNames?: FormerName[];
+    identification?: Identification;
+    links: CompanyOfficerLinks;
+    name: string;
+    nationality?: string;
+    occupation?: string;
+    officerRole: string;
+    principalOfficeAddress?: Address;
+    contactDetails: ContactDetails;
+    responsibilities?: string;
+    resignedOn?: string;
+    contributionCurrencyType?: string;
+    contributionCurrencyValue?: string;
+    contributionSubTypes?: ContributionSubType[];
+}
+
+export enum ContributionSubTypeEnum {
+    money = "money",
+    "land-or-property" = "land-or-property",
+    shares = "shares",
+    "services-or-goods" = "services-or-goods",
+    "any-other-asset" = "any-other-asset"
+}
+
+export interface ContributionSubType {
+    subType: ContributionSubTypeEnum;
 }
 
 export interface Address {
