@@ -52,10 +52,14 @@ export default class RequestClient extends AbstractClient {
             if (additionalOptions.body) {
                 options.data = additionalOptions.body;
             }
-
+            console.log(">>>>> AxiosRequestConfig options")
+            console.log(JSON.stringify(options, null, 2));
             // any errors (including status code errors) are thrown as exceptions and
             // will be caught in the catch block.
             const resp = await axios(options) as AxiosResponse;
+            console.log(">>>>> response")
+            console.log(JSON.stringify(resp, null, 2));
+            // any errors (including status code errors) are thrown as exce
             return {
                 status: resp.status,
                 body: resp.data,
