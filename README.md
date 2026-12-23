@@ -77,11 +77,11 @@ Then from within your local project, simply link it with the following command
 
 [Jest](https://jestjs.io) is the framework used in this project and all tests can be run using npm.
 
-    npm t
+    npm test
 
 To tun the tests with coverage, pass the `--coverage` flag on the command line.
 
-    npm t -- --coverage
+    npm test -- --coverage
 
 ### Dependency Overrides
 - **js-yaml@4.1.0**
